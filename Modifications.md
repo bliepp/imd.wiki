@@ -6,7 +6,7 @@
 
 ### Laser definition
 * `laser_fwhm` > spot size (diameter) of the laser [Angstrom]
-* `laser_power` > power and therefore implicitly defined intensity of the laser [eV per timestep?]
+* `laser_power` > power and therefore implicitly defined intensity of the laser [eV per timestep? eV per 10.18 fs? 1.574e-5 W?]
 * `laser_reflectivity` > approximation of the material reflectivity as a laser constant [0 to 1]
 * `laser_start_position` > where the laser starts (laser in z direction), a 2D float vector [Angstrom]
-* `laser_velocity` > the component-wise velocity of the laser, a 2D float vector [Angstrom per timestep]
+* `laser_velocity` > the component-wise velocity of the laser, a 2D float vector [Angstrom per timestep? Angstrom per 10.18 fs? 0.982 e4 m/s?]
