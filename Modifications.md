@@ -1,3 +1,4 @@
+* Binaries get prefixed with `fabio_`
 * Introduction of a compile parameter `slm` which changes the way the laser is specified. It is tailored towards the needs of a simulation of selective laser melting
   * Laser intensity is not given by the fluence but by the overall laser power
   * Laser is now in continuous mode
